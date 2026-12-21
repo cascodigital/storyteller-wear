@@ -1,0 +1,9 @@
+.buildenv
+build/
+dist/
+keys/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.pass
